@@ -1,0 +1,10 @@
+FROM composer:latest AS deps
+WORKDIR /app
+COPY composer.json .
+RUN composer install
+
+FROM php:8.4-cli
+WORKDIR /app
+COPY --from=deps /app/vendor ./vendor
+COPY . .
+CMD ["./vendor/bin/phpunit", "--testdox"]

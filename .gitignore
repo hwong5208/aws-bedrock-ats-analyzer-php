@@ -1,0 +1,24 @@
+# Python / CDK
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+cdk.out/
+
+# PHP / Composer
+lambda/ats_analyzer/vendor/
+lambda/ats_analyzer/composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / Secrets
+.env
+*.pem

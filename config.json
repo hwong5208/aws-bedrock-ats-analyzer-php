@@ -1,0 +1,8 @@
+{
+    "dev": {
+        "api_name": "AwsBedrockAtsAnalyzerPhpHTTPApi-dev"
+    },
+    "prod": {
+        "api_name": "AwsBedrockAtsAnalyzerPhpHTTPApi"
+    }
+}
